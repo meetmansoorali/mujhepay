@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>MujhePay — Zero-Commission Domestic Payments</title>
+  <meta name="title" content="MujhePay — Zero-Commission Domestic Payments" />
+  <meta name="description" content="MujhePay is a modern payment platform built for effortless, zero-commission domestic transfers and instant payments via @username." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mujhepay.com/" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mujhepay.com/" />
+  <meta property="og:title" content="MujhePay — Zero-Commission Domestic Payments" />
+  <meta property="og:description" content="Send and receive money domestically with zero commission. Pay anyone instantly using a simple @username." />
+  <meta property="og:site_name" content="MujhePay" />
+
+  <!-- Twitter / X Preview -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="MujhePay — Zero-Commission Domestic Payments" />
+  <meta name="twitter:description" content="Send and receive money domestically with zero commission. Pay anyone instantly using a simple @username." />
+
+  <!-- Circular 'M' Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230066FF'/%3E%3Cstop offset='100%25' stop-color='%230043A8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='32' fill='url(%23g)'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Plus Jakarta Sans, Arial, sans-serif' font-weight='800' font-size='32'%3EM%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "MujhePay",
+    "url": "https://mujhepay.com",
+    "description": "Zero-commission domestic payment platform with instant @username transfers.",
+    "sameAs": [
+      "https://instagram.com/mujhepay",
+      "https://x.com/mujhepay",
+      "https://tiktok.com/@mujhepay",
+      "https://linkedin.com/company/mujhepay",
+      "https://facebook.com/mujhepay",
+      "https://youtube.com/@mujhepay"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --blue: #0066FF;
+      --blue-deep: #0043A8;
+      --blue-hover: #0052CC;
+      --blue-tint: #F4F8FF;
+      --blue-border: rgba(0, 102, 255, 0.16);
+      --bg: #FFFFFF;
+      --surface: #FAFAFC;
+      --text-main: #090D16;
+      --text-secondary: #475467;
+      --text-muted: #98A2B3;
+      --border: #EAECF0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Ultra-Subtle Architectural Ambient Glow */
+    body::before {
+      content: "";
+      position: fixed;
+      top: -180px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 900px;
+      height: 520px;
+      background: radial-gradient(ellipse at center, rgba(0, 102, 255, 0.055) 0%, rgba(255, 255, 255, 0) 70%);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    /* Precision Top Navigation */
+    header {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .logo-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #0A6EFF 0%, #0043A8 100%);
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow:
+        0 6px 16px rgba(0, 102, 255, 0.22),
+        0 1px 2px rgba(0, 0, 0, 0.08),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.4);
+    }
+
+    .logo-text {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: -0.6px;
+      color: var(--text-main);
+    }
+
+    .logo-text span {
+      color: var(--blue);
+    }
+
+    .status-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      color: var(--text-secondary);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 13px;
+      border-radius: 999px;
+    }
+
+    /* Center Stage */
+    main {
+      width: 100%;
+      max-width: 620px;
+      margin: 0 auto;
+      padding: 20px 24px 64px;
+      text-align: center;
+    }
+
+    /* Live Waitlist Pill */
+    .counter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--blue-tint);
+      border: 1px solid var(--blue-border);
+      color: var(--blue);
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      margin-bottom: 28px;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .counter-pill.bump {
+      transform: scale(1.06);
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.16);
+    }
+
+    h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 3.35rem;
+      font-weight: 800;
+      line-height: 1.07;
+      letter-spacing: -1.8px;
+      color: var(--text-main);
+      margin-bottom: 20px;
+    }
+
+    h1 .accent {
+      background: linear-gradient(135deg, #0066FF 0%, #0043A8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      font-size: 1.08rem;
+      line-height: 1.65;
+      color: var(--text-secondary);
+      margin: 0 auto 36px;
+      max-width: 520px;
+      font-weight: 400;
+    }
+
+    .subtitle strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    /* High-Craft Segmented Value Bar */
+    .value-bar {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px;
+      margin-bottom: 40px;
+      box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03);
+    }
+
+    .value-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .value-item i {
+      color: var(--blue);
+      font-size: 0.82rem;
+    }
+
+    .value-divider {
+      width: 1px;
+      height: 16px;
+      background: var(--border);
+    }
+
+    /* Precision Primary Action Button */
+    .action-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .join-btn {
+      position: relative;
+      z-index: 2;
+      background: linear-gradient(180deg, #0B6EFF 0%, #005CE6 100%);
+      color: #FFFFFF;
+      border: 1px solid rgba(0, 71, 179, 0.4);
+      border-radius: 999px;
+      padding: 16px 38px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow:
+        0 10px 25px -5px rgba(0, 102, 255, 0.32),
+        0 2px 6px -1px rgba(0, 102, 255, 0.16),
+        inset 0 1px 0.5px rgba(255, 255, 255, 0.35);
+      transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+      user-select: none;
+    }
+
+    .join-btn:hover {
+      background: linear-gradient(180deg, #0062F5 0%, #0050C8 100%);
+      transform: translateY(-1px);
+      box-shadow:
+        0 14px 28px -5px rgba(0, 102, 255, 0.38),
+        0 4px 10px -2px rgba(0, 102, 255, 0.18),
+        inset 0 1px 0.5px rgba(255, 255, 255, 0.4);
+    }
+
+    .join-btn:disabled {
+      opacity: 0.75;
+      cursor: wait;
+    }
+
+    .join-btn.pop-anim {
+      animation: precisionPop 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .join-btn.joined {
+      background: var(--blue-tint);
+      border-color: var(--blue-border);
+      color: var(--blue);
+      box-shadow: none;
+      transform: none;
+    }
+
+    .join-btn.joined:hover {
+      background: #E8F0FE;
+      transform: none;
+      box-shadow: none;
+    }
+
+    .pulse-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 999px;
+      border: 1.5px solid var(--blue);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .pulse-ring.burst {
+      animation: softRing 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes precisionPop {
+      0% { transform: scale(1); }
+      35% { transform: scale(0.94); }
+      70% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes softRing {
+      0% {
+        transform: scale(0.98);
+        opacity: 0.5;
+      }
+      100% {
+        transform: scale(1.2, 1.4);
+        opacity: 0;
+      }
+    }
+
+    .micro-note {
+      margin-top: 14px;
+      font-size: 0.81rem;
+      color: var(--text-muted);
+    }
+
+    /* Social Follow & Suggestions Section */
+    .social-section {
+      margin-top: 56px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    .social-prompt {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+    }
+
+    .social-pills {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .social-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 0.98rem;
+      box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03);
+      transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .social-btn:hover {
+      border-color: var(--blue-border);
+      background: var(--blue-tint);
+      color: var(--blue);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 102, 255, 0.1);
+    }
+
+    /* Minimal Footer */
+    footer {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px;
+      text-align: center;
+      font-size: 0.81rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.35rem;
+        letter-spacing: -1.2px;
+      }
+      .subtitle {
+        font-size: 0.98rem;
+      }
+      .value-bar {
+        border-radius: 18px;
+        flex-direction: column;
+        padding: 8px 14px;
+        gap: 2px;
+      }
+      .value-divider {
+        width: 80%;
+        height: 1px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="https://mujhepay.com" class="logo" aria-label="MujhePay">
+      <div class="logo-circle">M</div>
+      <div class="logo-text">Mujhe<span>Pay</span></div>
+    </a>
+    <div class="status-tag">Early Access</div>
+  </header>
+
+  <main>
+    <div class="counter-pill" id="counterPill">
+      <span class="pulse-dot"></span>
+      <span><strong id="waitlistCount">0</strong> on the waitlist</span>
+    </div>
+
+    <h1>Domestic payments, <span class="accent">zero commission.</span></h1>
+    <p class="subtitle">
+      MujhePay is a modern payment platform built for effortless domestic transfers. Send and receive money with zero commission, or pay anyone instantly using a simple <strong>@username</strong>—no long account numbers required.
+    </p>
+
+    <div class="value-bar">
+      <span class="value-item"><i class="fa-solid fa-bolt"></i> Zero-fee transfers</span>
+      <span class="value-divider"></span>
+      <span class="value-item"><i class="fa-solid fa-at"></i> Pay via @username</span>
+      <span class="value-divider"></span>
+      <span class="value-item"><i class="fa-solid fa-shield-halved"></i> Instant settlement</span>
+    </div>
+
+    <div>
+      <div class="action-wrap">
+        <span class="pulse-ring" id="pulseRing"></span>
+        <button type="button" class="join-btn" id="joinBtn">
+          <i class="fa-regular fa-heart" id="btnIcon"></i>
+          <span id="btnText">Join waitlist</span>
+        </button>
+      </div>
+      <div class="micro-note" id="microNote">Tap above to add your spot to the waitlist.</div>
+    </div>
+
+    <!-- Follow & Suggestions Social Block -->
+    <div class="social-section">
+      <p class="social-prompt">Follow us to stay updated or share your suggestions</p>
+      <div class="social-pills">
+        <a href="https://instagram.com/mujhepay" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://x.com/mujhepay" target="_blank" rel="noopener" class="social-btn" aria-label="X" title="X (Twitter)">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+        <a href="https://tiktok.com/@mujhepay" target="_blank" rel="noopener" class="social-btn" aria-label="TikTok" title="TikTok">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+        <a href="https://facebook.com/mujhepay" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook" title="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://youtube.com/@mujhepay" target="_blank" rel="noopener" class="social-btn" aria-label="YouTube" title="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        <a href="https://linkedin.com/company/mujhepay" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn" title="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 MujhePay
+  </footer>
+
+ <script>
+    const STORAGE_KEY = 'mujhepay_waitlist_joined_v5';
+    const API_KEY = 'ut_1dbyTdSdusQ8huTAvf0YJmDEItYPsa6cngb9aTPw';
+    const BASE_ENDPOINT = 'https://api.counterapi.dev/v2/mansoor-alis-team-6543/mujhepay';
+
+    const countEl = document.getElementById('waitlistCount');
+    const counterPill = document.getElementById('counterPill');
+    const joinBtn = document.getElementById('joinBtn');
+    const btnIcon = document.getElementById('btnIcon');
+    const btnText = document.getElementById('btnText');
+    const microNote = document.getElementById('microNote');
+    const pulseRing = document.getElementById('pulseRing');
+
+    let globalCount = 0;
+    let isJoined = localStorage.getItem(STORAGE_KEY) === 'true';
+
+    function triggerMinimalPop() {
+      joinBtn.classList.remove('pop-anim');
+      pulseRing.classList.remove('burst');
+      counterPill.classList.remove('bump');
+
+      void joinBtn.offsetWidth;
+
+      joinBtn.classList.add('pop-anim');
+      pulseRing.classList.add('burst');
+      counterPill.classList.add('bump');
+
+      setTimeout(() => counterPill.classList.remove('bump'), 300);
+    }
+
+    function updateUI(animate) {
+      if (animate) triggerMinimalPop();
+
+      countEl.textContent = globalCount.toLocaleString();
+
+      if (isJoined) {
+        joinBtn.classList.add('joined');
+        btnIcon.className = 'fa-solid fa-heart';
+        btnText.textContent = 'On the waitlist';
+        microNote.textContent = 'Spot added. Tap again to undo.';
+      } else {
+        joinBtn.classList.remove('joined');
+        btnIcon.className = 'fa-regular fa-heart';
+        btnText.textContent = 'Join waitlist';
+        microNote.textContent = 'Tap above to add your spot to the waitlist.';
+      }
+    }
+
+    // Recursively find the numeric count in CounterAPI v2 JSON response
+    function extractCount(obj) {
+      if (!obj || typeof obj !== 'object') return 0;
+      if (typeof obj.count === 'number') return Math.max(0, obj.count);
+      if (typeof obj.up_count === 'number') {
+        return Math.max(0, obj.up_count - (obj.down_count || 0));
+      }
+      if (obj.data) return extractCount(obj.data);
+      return 0;
+    }
+
+    async function callCounterAPI(path = '') {
+      const url = `${BASE_ENDPOINT}${path}`;
+      const res = await fetch(url, {
+        method: 'GET',
+        headers: {
+          'Authorization': `Bearer ${API_KEY}`
+        }
+      });
+
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status}: ${await res.text()}`);
+      }
+
+      const json = await res.json();
+      console.log('CounterAPI Response:', json); // Check F12 Console to inspect
+      return extractCount(json);
+    }
+
+    // Load initial count
+    async function loadGlobalCount() {
+      try {
+        globalCount = await callCounterAPI('');
+        updateUI(false);
+      } catch (err) {
+        console.warn('Initial fetch failed (likely CORS if opened via file://):', err);
+      }
+    }
+
+    joinBtn.addEventListener('click', async () => {
+      joinBtn.disabled = true;
+
+      try {
+        const actionPath = !isJoined ? '/up' : '/down';
+        globalCount = await callCounterAPI(actionPath);
+        isJoined = !isJoined;
+        localStorage.setItem(STORAGE_KEY, isJoined.toString());
+        updateUI(isJoined);
+      } catch (err) {
+        console.error('Counter update error:', err);
+        alert('Could not connect to CounterAPI. Make sure you are viewing this on GitHub Pages (https://) and not opening the local file directly.');
+      } finally {
+        joinBtn.disabled = false;
+      }
+    });
+
+    updateUI(false);
+    loadGlobalCount();
+  </script>
+
+</body>
+</html>
