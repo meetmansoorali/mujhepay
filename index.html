@@ -3,38 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  
-  <!-- Primary SEO Meta Tags -->
+
   <title>MujhePay — Zero-Commission Domestic Payments</title>
   <meta name="title" content="MujhePay — Zero-Commission Domestic Payments" />
   <meta name="description" content="MujhePay is a modern payment platform built for effortless, zero-commission domestic transfers and instant payments via @username." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://mujhepay.com/" />
 
-  <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://mujhepay.com/" />
   <meta property="og:title" content="MujhePay — Zero-Commission Domestic Payments" />
   <meta property="og:description" content="Send and receive money domestically with zero commission. Pay anyone instantly using a simple @username." />
   <meta property="og:site_name" content="MujhePay" />
 
-  <!-- Twitter / X Preview -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="MujhePay — Zero-Commission Domestic Payments" />
   <meta name="twitter:description" content="Send and receive money domestically with zero commission. Pay anyone instantly using a simple @username." />
 
-  <!-- Circular 'M' Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230066FF'/%3E%3Cstop offset='100%25' stop-color='%230043A8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='32' fill='url(%23g)'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Plus Jakarta Sans, Arial, sans-serif' font-weight='800' font-size='32'%3EM%3C/text%3E%3C/svg%3E" />
 
-  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Font Awesome 6 -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
 
-  <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -57,7 +50,6 @@
     :root {
       --blue: #0066FF;
       --blue-deep: #0043A8;
-      --blue-hover: #0052CC;
       --blue-tint: #F4F8FF;
       --blue-border: rgba(0, 102, 255, 0.16);
       --bg: #FFFFFF;
@@ -88,21 +80,19 @@
       overflow-x: hidden;
     }
 
-    /* Ultra-Subtle Architectural Ambient Glow */
     body::before {
       content: "";
       position: fixed;
       top: -180px;
       left: 50%;
       transform: translateX(-50%);
-      width: 900px;
-      height: 520px;
-      background: radial-gradient(ellipse at center, rgba(0, 102, 255, 0.055) 0%, rgba(255, 255, 255, 0) 70%);
+      width: 920px;
+      height: 540px;
+      background: radial-gradient(ellipse at center, rgba(0, 102, 255, 0.06) 0%, rgba(255, 255, 255, 0) 70%);
       pointer-events: none;
       z-index: -1;
     }
 
-    /* Precision Top Navigation */
     header {
       width: 100%;
       max-width: 1120px;
@@ -162,16 +152,14 @@
       border-radius: 999px;
     }
 
-    /* Center Stage */
     main {
       width: 100%;
-      max-width: 620px;
+      max-width: 640px;
       margin: 0 auto;
       padding: 20px 24px 64px;
       text-align: center;
     }
 
-    /* Live Waitlist Pill */
     .counter-pill {
       display: inline-flex;
       align-items: center;
@@ -220,8 +208,7 @@
       line-height: 1.65;
       color: var(--text-secondary);
       margin: 0 auto 36px;
-      max-width: 520px;
-      font-weight: 400;
+      max-width: 530px;
     }
 
     .subtitle strong {
@@ -229,7 +216,6 @@
       font-weight: 600;
     }
 
-    /* High-Craft Segmented Value Bar */
     .value-bar {
       display: inline-flex;
       align-items: center;
@@ -264,7 +250,6 @@
       background: var(--border);
     }
 
-    /* Precision Primary Action Button */
     .action-wrap {
       position: relative;
       display: inline-flex;
@@ -366,7 +351,6 @@
       color: var(--text-muted);
     }
 
-    /* Social Follow & Suggestions Section */
     .social-section {
       margin-top: 56px;
       padding-top: 32px;
@@ -412,7 +396,6 @@
       box-shadow: 0 4px 12px rgba(0, 102, 255, 0.1);
     }
 
-    /* Minimal Footer */
     footer {
       width: 100%;
       max-width: 1120px;
@@ -484,7 +467,6 @@
       <div class="micro-note" id="microNote">Tap above to add your spot to the waitlist.</div>
     </div>
 
-    <!-- Follow & Suggestions Social Block -->
     <div class="social-section">
       <p class="social-prompt">Follow us to stay updated or share your suggestions</p>
       <div class="social-pills">
@@ -514,10 +496,11 @@
     © 2026 MujhePay
   </footer>
 
- <script>
-    const STORAGE_KEY = 'mujhepay_waitlist_joined_v5';
-    const API_KEY = 'ut_1dbyTdSdusQ8huTAvf0YJmDEItYPsa6cngb9aTPw';
-    const BASE_ENDPOINT = 'https://api.counterapi.dev/v2/mansoor-alis-team-6543/mujhepay';
+  <script>
+    // Replace with your own proxy URL that forwards to CounterAPI v2 with your token on the server.
+    // Example routes: `${PROXY_BASE}` (GET), `${PROXY_BASE}/up` (GET), `${PROXY_BASE}/down` (GET)
+    const PROXY_BASE = '';
+    const STORAGE_KEY = 'mujhepay_waitlist_joined_v7';
 
     const countEl = document.getElementById('waitlistCount');
     const counterPill = document.getElementById('counterPill');
@@ -534,19 +517,15 @@
       joinBtn.classList.remove('pop-anim');
       pulseRing.classList.remove('burst');
       counterPill.classList.remove('bump');
-
       void joinBtn.offsetWidth;
-
       joinBtn.classList.add('pop-anim');
       pulseRing.classList.add('burst');
       counterPill.classList.add('bump');
-
       setTimeout(() => counterPill.classList.remove('bump'), 300);
     }
 
     function updateUI(animate) {
       if (animate) triggerMinimalPop();
-
       countEl.textContent = globalCount.toLocaleString();
 
       if (isJoined) {
@@ -562,9 +541,9 @@
       }
     }
 
-    // Recursively find the numeric count in CounterAPI v2 JSON response
     function extractCount(obj) {
       if (!obj || typeof obj !== 'object') return 0;
+      if (typeof obj.value === 'number') return Math.max(0, obj.value);
       if (typeof obj.count === 'number') return Math.max(0, obj.count);
       if (typeof obj.up_count === 'number') {
         return Math.max(0, obj.up_count - (obj.down_count || 0));
@@ -573,46 +552,44 @@
       return 0;
     }
 
-    async function callCounterAPI(path = '') {
-      const url = `${BASE_ENDPOINT}${path}`;
-      const res = await fetch(url, {
-        method: 'GET',
-        headers: {
-          'Authorization': `Bearer ${API_KEY}`
-        }
-      });
-
-      if (!res.ok) {
-        throw new Error(`HTTP ${res.status}: ${await res.text()}`);
+    async function callProxy(path = '') {
+      if (!PROXY_BASE) {
+        throw new Error('PROXY_BASE is not configured.');
       }
-
-      const json = await res.json();
-      console.log('CounterAPI Response:', json); // Check F12 Console to inspect
-      return extractCount(json);
+      const res = await fetch(`${PROXY_BASE}${path}`);
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status}`);
+      }
+      const data = await res.json();
+      return extractCount(data);
     }
 
-    // Load initial count
     async function loadGlobalCount() {
+      if (!PROXY_BASE) return;
       try {
-        globalCount = await callCounterAPI('');
+        globalCount = await callProxy('');
         updateUI(false);
       } catch (err) {
-        console.warn('Initial fetch failed (likely CORS if opened via file://):', err);
+        console.warn('Initial counter load skipped/failed:', err);
       }
     }
 
     joinBtn.addEventListener('click', async () => {
-      joinBtn.disabled = true;
+      if (!PROXY_BASE) {
+        microNote.textContent = 'Set PROXY_BASE in the script to connect your server proxy.';
+        return;
+      }
 
+      joinBtn.disabled = true;
       try {
         const actionPath = !isJoined ? '/up' : '/down';
-        globalCount = await callCounterAPI(actionPath);
+        globalCount = await callProxy(actionPath);
         isJoined = !isJoined;
         localStorage.setItem(STORAGE_KEY, isJoined.toString());
         updateUI(isJoined);
       } catch (err) {
         console.error('Counter update error:', err);
-        alert('Could not connect to CounterAPI. Make sure you are viewing this on GitHub Pages (https://) and not opening the local file directly.');
+        microNote.textContent = 'Could not update waitlist count right now.';
       } finally {
         joinBtn.disabled = false;
       }
